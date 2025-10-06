@@ -1,0 +1,16 @@
+<%- include('partials/header') %>
+
+<h1 class="category-h1"><%= katId %> Kategoria</h1>
+<ul class="recipe-list">
+  <% reseptit.forEach(function(resepti) { %>
+  <li>
+    <h2><%= resepti.nimi %></h2>
+    <img src="<%= resepti.kuva %>" alt="<%= resepti.nimi %>" width="200" />
+    <p>
+      <a href="/recepti-id/<%= resepti.id %>">Näytä resepti</a>
+    </p>
+  </li>
+  <% }) %>
+</ul>
+
+<%- include('partials/footer') %>

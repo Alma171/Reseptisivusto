@@ -1,0 +1,18 @@
+<%- include('partials/header') %>
+
+<h1>Reseptit</h1>
+<h2>Valitse kategoria</h2>
+
+<div class="categories">
+  <% kategoriat.forEach(kat => { %>
+  <button
+    class="category-btn"
+    onclick="location.href='/kategoriat/<%= kat.idCategory %>'">
+
+    <span class="material-icons">menu_book</span>
+    <%= kat.strCategory %>
+  </button>
+  <% }); %>
+</div>
+
+<%- include('partials/footer') %>

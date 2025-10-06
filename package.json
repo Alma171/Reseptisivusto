@@ -1,0 +1,29 @@
+{
+  "name": "ryhm-ty-projekti",
+  "version": "1.0.0",
+  "description": "Aihe: Receptisivusto",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moonn-dev/Ryhm-ty-projekti.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/moonn-dev/Ryhm-ty-projekti/issues"
+  },
+  "homepage": "https://github.com/moonn-dev/Ryhm-ty-projekti#readme",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.14.0",
+    "node-fetch": "^3.3.2"
+  }
+}

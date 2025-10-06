@@ -1,0 +1,19 @@
+<%- include('partials/header') %>
+
+<h1>Hakutulokset: "<%= hakusana %>"</h1>
+
+<% if (reseptit.length === 0) { %>
+<p>Ei löytynyt reseptejä.</p>
+<% } else { %>
+<ul class="recipe-list">
+  <% reseptit.forEach((resepti) => { %>
+  <li>
+    <h2><%= resepti.nimi %></h2>
+    <img src="<%= resepti.kuva %>" alt="<%= resepti.nimi %>" width="200" />
+    <p>
+      <a href="/recepti-id/<%= resepti.id %>">Näytä resepti</a>
+    </p>
+  </li>
+  <% }) %>
+</ul>
+<% } %> <%- include('partials/footer') %>

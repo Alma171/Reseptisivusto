@@ -1,0 +1,28 @@
+<%- include('partials/header') %>
+
+<h2 class="recipe-title"><%= tiedot.nimi %> resepti</h2>
+
+<img src="<%= tiedot.kuva %>" alt="<%= tiedot.nimi %>" width="300" class="recipe-img"/>
+
+<div class="container">
+<h3>Ainekset:</h3>
+<ul class="ingredients">
+  <% tiedot.ainekset.forEach((aine) => { %>
+  <li><%= aine %></li>
+  <% }) %>
+</ul>
+</div>
+
+<h3>Ohjeet:</h3>
+<p class="instructions"><%= tiedot.ohjeet %></p>
+
+<% if (tiedot.linkki) { %>
+  <p>
+    <a href="<%= tiedot.linkki %>" target="_blank" class="source-link">Lue lisää alkuperäisestä lähteestä</a>
+  </p>
+
+  <p>
+    <a href="/arvostelut/<%= tiedot.id %>" class="rate-recipe">Arvostele resepti</a>
+  </p>
+<% } %> 
+<%- include('partials/footer') %>

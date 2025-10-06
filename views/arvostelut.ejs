@@ -1,0 +1,29 @@
+<%- include('partials/header') %> <% if (kayttaja) { %>
+<form class="form-arvostelut" action="/arvostelut/arvostele/<%= reseptiId %>" method="POST">
+  <label>Tähdet (1-5):</label>
+  <input type="number" name="tahdet" min="1" max="5" required />
+  <label>Kommentti:</label>
+  <textarea name="kommentti" rows="3"></textarea>
+  <button type="submit">Lähetä arvostelu</button>
+</form>
+<% } else { %>
+<p><a href="/kirjaudu">Kirjaudu sisään</a> arvostellaksesi.</p>
+<% } %>
+
+<div class="arvosana-kenttä">
+  <h2>
+    Käyttäjien arvosana: <% if(keskiarvo) { %> <%= keskiarvo.toFixed(1) %> <% }
+    else { %> Ei vielä arvioita <% } %> / 5
+  </h2>
+
+  <ul>
+    <% arvostelut.forEach(arv => { %>
+    <li class="arvostelut">
+      <strong><%= arv.tahdet %> <i class="bi bi-star-fill"></i></strong> <%= arv.kommentti %> <br />
+      <small><%= new Date(arv.luotu).toLocaleDateString() %></small>
+    </li>
+    <% }) %>
+  </ul>
+</div>
+
+<%- include('partials/footer') %>

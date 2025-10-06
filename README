@@ -1,0 +1,75 @@
+Aihe: Receptisivusto
+
+Projektin jäsenet: Grace, Ella ja Alma
+
+Kuvaus
+Reseptiguru on web-sovellus, jossa käyttäjät voivat hakea reseptejä TheMealDB API:n avulla. 
+Rekisteröityneet käyttäjät voivat arvostella reseptejä (1–5 tähteä ja valinnainen kommentti), 
+kun taas kaikki käyttäjät voivat selata reseptejä ja lukea muiden arvosteluja. 
+Jokaisen reseptin sivulla näytetään arvostelujen keskiarvo ja yksittäiset kommentit.
+
+Keskeiset ominaisuudet
+
+Reseptihaku ja selaus nimen, ainesosan tai kategorian mukaan
+
+Reseptinäkymä, jossa näkyy kuva, ainekset, ohjeet ja linkki alkuperäiseen lähteeseen
+
+Käyttäjätilit: rekisteröityminen ja kirjautuminen sessioiden avulla
+
+Arvostelujärjestelmä: 1–5 tähteä ja kommentti, tallennetaan tietokantaan
+
+Arvostelujen keskiarvo ja kommentit näkyvät reseptisivulla
+
+Lisäominaisuudet (valinnaiset)
+
+Reseptien sivutus ja lajittelu (nimen, kategorian tai arvostelujen mukaan)
+
+Suosikkireseptit käyttäjäprofiilissa
+
+Profiilisivu, jossa näkyy käyttäjän arvostelut ja suosikit
+
+Teknologia
+
+Backend: Node.js
+
+API: TheMealDB
+
+Tietokanta: esim. PostgreSQL / MongoDB
+
+Frontend: HTML, CSS, JavaScript
+
+Ulkoasu ja tyyli
+
+Värit:
+
+Pääväri: #d69d70
+
+Toissijainen: #70816f
+
+Tausta: #f7f1e3
+
+Teksti: #333333
+
+Korostus: #d35400
+
+Fontit:
+
+Otsikot: Playfair Display
+
+Teksti: Lato
+
+Korostukset: Caveat (valinnainen)
+
+Pyöristetyt painikkeet ja pehmeät hover-efektit
+
+Kuvilla kevyt varjostus (box-shadow)
+
+Sprinttijako
+
+Sprintti 1: MVP – Reseptihaku ja selaus
+
+Sprintti 2: Käyttäjätilit ja tietokanta
+
+Sprintti 3: Arvostelujärjestelmä
+
+Sprintti 4: Viimeistely ja responsiivisuus
